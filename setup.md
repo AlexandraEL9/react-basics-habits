@@ -38,3 +38,9 @@ git push -u origin main
 ```powershell
 npm start
 ```
+
+---
+
+## Working adaptations.
+
+- Replace App.js
